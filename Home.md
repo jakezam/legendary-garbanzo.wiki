@@ -1,3 +1,3 @@
-Welcome to the legendary-garbanzo wiki!
+Welcome to the inployd wiki!
 
-This wiki will contain valuable information on the project!
+This wiki contains information on both the frontend repository and the backend repository!
