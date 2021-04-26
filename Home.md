@@ -1,3 +1,1 @@
-Welcome to the inployd wiki!
-
-This wiki contains information on both the frontend repository and the backend repository!
+We don't use a wiki, all information regarded to the project is located in the various README.md files and other .md files. 
